@@ -11,7 +11,7 @@ npm run cap:sync
 cd android && ./gradlew assembleDebug
 ```
 
-يُبنى APK بمعمارية `armeabi-v7a` فقط في `android/app/build/outputs/apk/debug/app-armeabi-v7a-debug.apk`. يجب تشغيل التطبيق على هاتف متصل بالشبكة المحلية نفسها التي يوجد فيها جهاز airOS. صفحة الويب العادية قد تمنع طلبات LAN بسياسة CORS؛ الاتصال المقصود هو تطبيق Android.
+ينتج البناء ملفات APK لمعمارية `armeabi-v7a` و`arm64-v8a` و`x86` و`x86_64`، إضافة إلى APK موحّد؛ توجد الملفات في `android/app/build/outputs/apk/debug/`. يجب تشغيل التطبيق على هاتف متصل بالشبكة المحلية نفسها التي يوجد فيها جهاز airOS. صفحة الويب العادية قد تمنع طلبات LAN بسياسة CORS؛ الاتصال المقصود هو تطبيق Android.
 
 ## تسجيل الدخول
 
